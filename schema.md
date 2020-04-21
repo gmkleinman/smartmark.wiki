@@ -67,3 +67,4 @@
 
 * `annotation_id` references `annotations`
 * `upvoter_id` references `users`
+* index on `[:upvoter_id, :annotation_id], unique: true`
