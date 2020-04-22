@@ -23,7 +23,7 @@
 | id              | integer      | not null, primary key     |
 | title           | string       | not null                  |
 | author          | string       | not null                  |
-| body            | string       | not null                  |
+| body            | text         | not null                  |
 | created_at      | datetime     | not null                  |
 | updated_at      | datetime     | not null                  |
 
@@ -32,7 +32,7 @@
 | column name     | data type    | details                   |
 | ------------    | -------------| -------------             |
 | id              | integer      | not null, primary key     |
-| body            | string       | not null                  |
+| body            | text         | not null                  |
 | passage_id      | integer      | not null, indexed         |
 | annotator_id    | integer      | not null, indexed         |
 | created_at      | datetime     | not null                  |
@@ -46,7 +46,7 @@
 | column name     | data type    | details                   |
 | ------------    | -------------| -------------             |
 | id              | integer      | not null, primary key     |
-| body            | string       | not null                  |
+| body            | text         | not null                  |
 | passage_id      | integer      | not null, indexed         |
 | commenter_id    | integer      | not null, indexed         |
 | created_at      | datetime     | not null                  |
