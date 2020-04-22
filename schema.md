@@ -33,6 +33,7 @@
 | ------------    | -------------| -------------             |
 | id              | integer      | not null, primary key     |
 | body            | text         | not null                  |
+| upvote_count    | integer      | not null                  |
 | passage_id      | integer      | not null, indexed         |
 | annotator_id    | integer      | not null, indexed         |
 | created_at      | datetime     | not null                  |
