@@ -1,11 +1,16 @@
-The components are organized as follows:
+The components render in this order:
 
 Root
+
 App
+
 NavBar
+
 Main Component
+
 Footer
-The following routes, defined in App, will render components between NavBar and Footer.
+
+These routes are contained within App:
 
 * /login
 
