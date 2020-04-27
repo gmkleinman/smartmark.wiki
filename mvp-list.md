@@ -7,7 +7,7 @@ SmartMark is a Genius clone that provides a place for teachers to post passages 
 ### 2. New account creation, login, and demo login (04/28/2020, 2 days)
 * Users can sign up, log in, log out
 * Users can log in to demo account to explore site
-* Users have limited access without account. Logged out users can view passages, but cannot annotate, comment, like
+* Users have limited access without account. Logged out users can view passages, but cannot annotate, comment, or like
 
 ### 3. Passages (04/30/2020, 2 days)
 * Logged in users can create passages
