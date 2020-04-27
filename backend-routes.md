@@ -3,11 +3,11 @@
 ## HTML
 * `GET / StaticPageController#root`
 
-## API Endpoints
+## API Endpoints (Backend)
 ### `passages`
 * `GET /api/passages` - returns a list of all passages
 * `GET /api/passages/:id` - returns a single passage
-* `POST /api/passages' - creates a passage
+* `POST /api/passages` - creates a passage
 * `PATCH /api/passages/:id` - edits a passage
 * `DELETE /api/passages/:id` - deletes a passage
 
