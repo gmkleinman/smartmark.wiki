@@ -1,7 +1,5 @@
-
 ```{
   entities: {
-
     passages: {
       1: {
         id: 1,
@@ -22,7 +20,6 @@
         body: "There once was a man from Kerpluckit...",
       }
     },
-
     users: {
       1: {
         id: 1,
@@ -33,7 +30,6 @@
         username: "Chewbacca",
       }
     },
-
     annotations: {
       1: {
         body: "Here's the line you can tell how into him she is."
@@ -51,7 +47,6 @@
         commenter_id: 2,
       },
     }
-
     comments: {
       1: {
         body: "This poem is more chill than any of Dickinson's."
@@ -69,7 +64,6 @@
         commenter_id: 2,
       },
     }
-
     upvotes: {
       1: {
         annotation_id: 3,
@@ -85,12 +79,10 @@
       },
     }
   },
-
   errors: {
     login: ["Incorrect username/password combination"],
     annotations: ["Annotations cannot be blank"],
   },
-  
   session: { currentUserId: 1 }
 }
 ```
