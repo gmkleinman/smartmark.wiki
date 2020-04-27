@@ -1,3 +1,5 @@
+```javascript```
+`
 {
   entities: {
 
@@ -85,10 +87,6 @@
     }
   },
 
-  ui: {
-    loading: true/false
-  },
-
   errors: {
     login: ["Incorrect username/password combination"],
     annotations: ["Annotations cannot be blank"],
@@ -96,3 +94,4 @@
   
   session: { currentUserId: 1 }
 }
+`
