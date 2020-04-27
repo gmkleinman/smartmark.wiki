@@ -2,9 +2,9 @@
 
 SmartMark is a Genius clone that provides a place for teachers to post passages from literature, and allows students to submit annotations & comments on each passage, and "likes" on the annotations.
 
-# 1. Hosting Heroku (04/27/2020)
+## 1. Hosting Heroku (04/27/2020)
 
-#2. New account creation, login, and demo login (04/28/2020, 2 days)
+## 2. New account creation, login, and demo login (04/28/2020, 2 days)
 * Users can sign up, log in, log out
 * Users can log in to demo account to explore site
 * Users have limited access without account. Logged out users can view passages, but cannot annotate, comment, like
