@@ -5,10 +5,10 @@ Welcome to the SmartMark wiki!
 
 * [MVP List](https://github.com/gmkleinman/SmartMark/wiki/mvp-list)
 
-* [Schema] (https://github.com/gmkleinman/SmartMark/wiki/mvp-list)
+* [Schema](https://github.com/gmkleinman/SmartMark/wiki/mvp-list)
 
-* [Sample State] (https://github.com/gmkleinman/SmartMark/wiki/mvp-list)
+* [Sample State](https://github.com/gmkleinman/SmartMark/wiki/mvp-list)
 
-* [Frontend routes] and components (https://github.com/gmkleinman/SmartMark/wiki/mvp-list)
+* [Frontend routes and components](https://github.com/gmkleinman/SmartMark/wiki/mvp-list)
 
-* [Backend routes] (https://github.com/gmkleinman/SmartMark/wiki/mvp-list)
+* [Backend routes](https://github.com/gmkleinman/SmartMark/wiki/mvp-list)
