@@ -7,7 +7,6 @@ The organizational tree is:
     * Footer
 
 These routes are contained within App:
-
 * /
   * Front Page
 * /login
@@ -17,9 +16,17 @@ These routes are contained within App:
 * /index
   * PassageIndex
     * PassageIndexItem
-* /passage/:passageId
-  * PassageComponent
-  * CommentComponent
-*  /annotation/:annotationId
-  * AnnotationComponent
-  * LikeComponent
+* /passages/:passageId/create
+  * PassageForm
+* /passages/:passageId
+  * PassageShow
+  * CommentShow
+* /passages/:passageId/edit
+  * PassageForm
+* /annotations/:annotationId/create
+  * AnnotationForm
+* /annotations/:annotationId
+  * AnnotationShow
+  * LikeShow
+* /annotations/:annotationId/edit
+  * AnnotateForm
