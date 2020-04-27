@@ -1,6 +1,6 @@
 # Database Schema
 
-## users
+## `users`
 
 | column name     | data type    | details                   |
 | ------------    | -------------| -------------             |
@@ -16,7 +16,7 @@
 * index on email, unique: true
 * index on session_token, unique: true
 
-## passages
+## `passages`
 
 | column name     | data type    | details                   |
 | ------------    | -------------| -------------             |
@@ -27,7 +27,7 @@
 | created_at      | datetime     | not null                  |
 | updated_at      | datetime     | not null                  |
 
-## annotations
+## `annotations`
 
 | column name     | data type    | details                                |
 | ------------    | -------------| -------------                          |
@@ -42,7 +42,7 @@
 * `passage_id` references `passages`
 * `annotator_id` references `users`
 
-## comments
+## `comments`
 
 | column name     | data type    | details                                  |
 | ------------    | -------------| -------------                            |
@@ -56,7 +56,7 @@
 * `passage_id` references `passages`
 * `commenter_id` references `users`
 
-## upvotes
+## `upvotes`
 
 | column name     | data type    | details                                  |
 | ------------    | -------------| -------------                            |
