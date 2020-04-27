@@ -29,42 +29,42 @@
 
 ## annotations
 
-| column name     | data type    | details                   |
-| ------------    | -------------| -------------             |
-| id              | integer      | not null, primary key     |
-| body            | text         | not null                  |
-| upvote_count    | integer      | not null                  |
-| passage_id      | integer      | not null, indexed         |
-| annotator_id    | integer      | not null, indexed         |
-| created_at      | datetime     | not null                  |
-| updated_at      | datetime     | not null                  |
+| column name     | data type    | details                                |
+| ------------    | -------------| -------------                          |
+| id              | integer      | not null, primary key                  |
+| body            | text         | not null                               |
+| upvote_count    | integer      | not null                               |
+| passage_id      | integer      | not null, indexed, foreign key         |
+| annotator_id    | integer      | not null, indexed, foreign key         |
+| created_at      | datetime     | not null                               |
+| updated_at      | datetime     | not null                               |
 
 * `passage_id` references `passages`
 * `annotator_id` references `users`
 
 ## comments
 
-| column name     | data type    | details                   |
-| ------------    | -------------| -------------             |
-| id              | integer      | not null, primary key     |
-| body            | text         | not null                  |
-| passage_id      | integer      | not null, indexed         |
-| commenter_id    | integer      | not null, indexed         |
-| created_at      | datetime     | not null                  |
-| updated_at      | datetime     | not null                  |
+| column name     | data type    | details                                  |
+| ------------    | -------------| -------------                            |
+| id              | integer      | not null, primary key                    |
+| body            | text         | not null                                 |
+| passage_id      | integer      | not null, indexed, foreign key           |
+| commenter_id    | integer      | not null, indexed, foreign key           |
+| created_at      | datetime     | not null                                 |
+| updated_at      | datetime     | not null                                 |
 
 * `passage_id` references `passages`
 * `commenter_id` references `users`
 
 ## upvotes
 
-| column name     | data type    | details                   |
-| ------------    | -------------| -------------             |
-| id              | integer      | not null, primary key     |
-| annotation_id   | integer      | not null, indexed         |
-| upvoter_id      | integer      | not null, indexed         |
-| created_at      | datetime     | not null                  |
-| updated_at      | datetime     | not null                  |
+| column name     | data type    | details                                  |
+| ------------    | -------------| -------------                            |
+| id              | integer      | not null, primary key                    |
+| annotation_id   | integer      | not null, indexed, foreign key           |
+| upvoter_id      | integer      | not null, indexed, foreign key           |
+| created_at      | datetime     | not null                                 |
+| updated_at      | datetime     | not null                                 |
 
 * `annotation_id` references `annotations`
 * `upvoter_id` references `users`
