@@ -1,33 +1,33 @@
 # Frontend Routes and Components
 The organizational tree is:
 
-* Root
-  * App
-    * NavBar
+* `Root`
+  * `App`
+    * `NavBar`
     * Main Component
-    * Footer
+    * `Footer`
 
 These routes are contained within App:
-* /
-  * Front Page
-* /login
-  * SessionForm
-* /signup
-  * SessionForm
-* /index
-  * PassageIndex
-    * PassageIndexItem
-* /passages/:passageId/create
-  * PassageForm
-* /passages/:passageId
-  * PassageShow
-  * CommentShow
-* /passages/:passageId/edit
-  * PassageForm
-* /annotations/:annotationId/create
-  * AnnotationForm
-* /annotations/:annotationId
-  * AnnotationShow
-  * LikeShow
-* /annotations/:annotationId/edit
-  * AnnotateForm
+* `/`
+  * `Splash`
+* `/login`
+  * `SessionForm`
+* `/signup`
+  * `SessionForm`
+* `/index`
+  * `PassageIndex`
+    * `PassageIndexItem`
+* `/passages/:passageId/create`
+  * `PassageForm`
+* `/passages/:passageId`
+  * `PassageShow`
+  * `CommentShow`
+* `/passages/:passageId/edit`
+  * `PassageForm`
+* `/annotations/:annotationId/create`
+  * `AnnotationForm`
+* `/annotations/:annotationId`
+  * `AnnotationShow`
+  * `LikeShow`
+* `/annotations/:annotationId/edit`
+  * `AnnotateForm`
