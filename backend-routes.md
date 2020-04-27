@@ -13,13 +13,13 @@
 
 ### `annotations`
 * `GET /api/annotations/:id` - returns a single annotation
-* `POST /api/annotations' - creates an annotation
+* `POST /api/annotations` - creates an annotation
 * `PATCH /api/annotations/:id` - edits an annotation
 * `DELETE /api/annotations/:id` - deletes an annotation
 
 ### `comments`
 * `GET /api/comments/:id` - returns a single comment
-* `POST /api/comments' - creates a comment
+* `POST /api/comments` - creates a comment
 * `PATCH /api/comments/:id` - edits a comment
 * `DELETE /api/comments/:id` - deletes a comment
 
