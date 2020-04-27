@@ -1,7 +1,7 @@
-```javascript```
-`
-{
+
+```{
   entities: {
+
     passages: {
       1: {
         id: 1,
@@ -93,4 +93,4 @@
   
   session: { currentUserId: 1 }
 }
-`
+```
