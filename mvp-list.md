@@ -12,17 +12,17 @@ SmartMark is a Genius clone that provides a place for teachers to post passages 
 ### 3. Passages (04/30/2020, 2 days)
 * Logged in users can create passages
 * Users can view list of all passages
-* Passage creator can edit existing passage
+* Passage creator can edit and delete existing passage
 
 ### 4. Annotations (05/04/2020, 2 days)
 * Logged in users can create annotations on passages
 * Users can view existing annotations
-* Annotation creator can edit existing annotation
+* Annotation creator can edit and delete existing annotation
 
 ### 5. Comments (05/06/2020, 2 days)
 * Logged in users can create comments on passages
 * Users can view existing comments
-* Comment creator can edit existing comment
+* Comment creator can edit and delete existing comment
 
 ### 6. Likes (05/07/2020, 1 day)
 * Logged in users can like annotations
