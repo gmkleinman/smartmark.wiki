@@ -1,7 +1,7 @@
 Welcome to the SmartMark wiki!
 
 # SmartMark Design Documents
-[SmartMark Live Site](PLACEHOLDER)
+[SmartMark Live Site](http://smartmark0.herokuapp.com/#/)
 
 * [MVP List](https://github.com/gmkleinman/SmartMark/wiki/mvp-list)
 
