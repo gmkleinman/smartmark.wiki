@@ -33,7 +33,6 @@
 | ------------    | -------------| -------------                          |
 | `id`              | integer      | not null, primary key                  |
 | `body`            | text         | not null                               |
-| `upvote_count`    | integer      | not null                               |
 | `passage_id`      | integer      | not null, indexed, foreign key         |
 | `annotator_id`    | integer      | not null, indexed, foreign key         |
 | `created_at`      | datetime     | not null                               |
