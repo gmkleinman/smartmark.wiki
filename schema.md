@@ -23,7 +23,7 @@
 | `id`.             | integer      | not null, primary key     |
 | `title`           | string       | not null                  |
 | `author`          | string       | not null                  |
-| `body`            | text         | not null                  |
+| `body`            | array         | not null                  |
 | `created_at`      | datetime     | not null                  |
 | `updated_at`      | datetime     | not null                  |
 
@@ -33,6 +33,8 @@
 | ------------    | -------------| -------------                          |
 | `id`              | integer      | not null, primary key                  |
 | `body`            | text         | not null                               |
+| `start_idx`      | integer      | not null, indexed, foreign key         |
+| `end_idx`    | integer      | not null, indexed, foreign key         |
 | `passage_id`      | integer      | not null, indexed, foreign key         |
 | `annotator_id`    | integer      | not null, indexed, foreign key         |
 | `created_at`      | datetime     | not null                               |
