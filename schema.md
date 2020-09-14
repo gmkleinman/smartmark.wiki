@@ -33,8 +33,8 @@
 | ------------    | -------------| -------------                          |
 | `id`              | integer      | not null, primary key                  |
 | `body`            | text         | not null                               |
-| `start_idx`      | integer      | not null, indexed, foreign key         |
-| `end_idx`    | integer      | not null, indexed, foreign key         |
+| `start_idx`      | integer      | not null          |
+| `end_idx`    | integer      | not null         |
 | `passage_id`      | integer      | not null, indexed, foreign key         |
 | `annotator_id`    | integer      | not null, indexed, foreign key         |
 | `created_at`      | datetime     | not null                               |
